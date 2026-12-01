@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#FFFFFF" />
+  <rect x="1.5" y="1.5" width="61" height="61" rx="12.5" stroke="#E7E5E4" strokeWidth="1.5" />
+  <!-- Exact Kaizen Crimson 'a' ring + diagonal sweep -->
+  <path
+    d="M27.5 34.5C27.5 40.3 23.1 44.8 17.5 44.8C11.9 44.8 7.5 40.3 7.5 34.5C7.5 28.7 11.9 24.2 17.5 24.2C21.2 24.2 24.1 26.2 26.2 29.8L33.5 42.4"
+    stroke="#B82025"
+    strokeWidth="5.2"
+    strokeLinecap="butt"
+    strokeLinejoin="round"
+  />
+  <!-- Exact Kaizen Crimson 'i' right arc with clean gap -->
+  <path
+    d="M40.5 24.6C41.8 24.3 43.1 24.2 44.5 24.2C50.1 24.2 54.5 28.7 54.5 34.5C54.5 40.3 50.1 44.8 44.5 44.8C42.2 44.8 40.1 44.1 38.4 42.8"
+    stroke="#B82025"
+    strokeWidth="5.2"
+    strokeLinecap="butt"
+  />
+  <!-- Charcoal dot above 'i' -->
+  <circle cx="43.5" cy="14.5" r="4" fill="#231F20" />
+</svg>
