@@ -20,66 +20,66 @@ export function KaizenLogo({
   return (
     <div className={`inline-flex flex-col select-none ${className}`}>
       <svg
-        viewBox={showTagline ? "0 0 320 96" : showSubtitle ? "0 0 320 76" : "0 0 320 56"}
+        viewBox={showTagline ? "0 0 236 94" : showSubtitle ? "0 0 236 74" : "0 0 236 56"}
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         className="w-full h-auto"
         aria-label="Kaizen Strategic Consultants Impex"
       >
-        {/* 'K' matching geometric stem + angled top + slightly curved lower leg */}
+        {/* 'K' */}
         <path
-          d="M12 8H19.2V28.5L38.5 8H47.5L28 29.2C34 36.2 40.5 44.5 47.2 52H37.8C32.2 45.2 26.8 38.2 21.8 31.8L19.2 34.6V52H12V8Z"
+          d="M8 6H15V28.5L35.5 6H44L24 28.4C30.2 35.6 36.6 44.2 43.4 52H34.6C29 45.2 23.8 38.2 18.8 31.6L15 36.1V52H8V6Z"
           fill={primaryText}
         />
 
-        {/* Exact Crimson 'a' circle + diagonal sweep down-right */}
+        {/* Compact Crimson 'a' loop open at ~4 o'clock, sweeping down-right into bottom curve */}
         <path
-          d="M77.5 34.5C77.5 43.6 70.6 50.8 62 50.8C53.4 50.8 46.5 43.6 46.5 34.5C46.5 25.4 53.4 18.2 62 18.2C67.8 18.2 72.5 21.3 75.8 26.8L87.8 47.6"
+          d="M70.8 42.4A13.4 13.4 0 1 1 70.2 26.8C75.2 32.8 79.4 42 84.8 45.4"
           stroke={crimson}
-          strokeWidth="6.4"
+          strokeWidth="6.1"
           strokeLinecap="butt"
           strokeLinejoin="round"
         />
 
-        {/* Exact Crimson 'i' open C-arc on the right with clean white gap from 'a' tail */}
+        {/* Compact Crimson 'i' continuing from bottom break, sweeping counter-clockwise up to top */}
         <path
-          d="M99.2 18.7C101.1 18.4 103.1 18.2 105.2 18.2C113.8 18.2 120.7 25.4 120.7 34.5C120.7 43.6 113.8 50.8 105.2 50.8C101.6 50.8 98.3 49.6 95.6 47.5"
+          d="M88.6 46.1A13.4 13.4 0 1 0 91.6 22.8"
           stroke={crimson}
-          strokeWidth="6.4"
+          strokeWidth="6.1"
           strokeLinecap="butt"
         />
 
-        {/* Dot above 'i' */}
-        <circle cx="102.5" cy="9.2" r="4.6" fill={primaryText} />
+        {/* Charcoal dot positioned above top-left of 'i' arc */}
+        <circle cx="91.2" cy="11.8" r="4.4" fill={primaryText} />
 
-        {/* 'z' */}
+        {/* 'z' (compact kerning) */}
         <path
-          d="M132 18.5H163V24.2L140.5 45.5H163.5V52H131V46.3L153.5 25H132V18.5Z"
+          d="M115 20H145V25.5L123.2 46H145.5V52H114V46.5L135.8 26H115V20Z"
           fill={primaryText}
         />
 
-        {/* 'e' */}
+        {/* 'e' (compact kerning) */}
         <path
-          d="M189.5 52.8C178.2 52.8 170.5 45.1 170.5 35C170.5 24.7 178 17.2 189 17.2C200.2 17.2 207 24.5 207 34.6C207 35.6 206.9 36.6 206.8 37.3H177.8C178.5 43.2 183.1 46.8 189.8 46.8C194.4 46.8 198 45.1 200.8 42.3L205.2 46.5C201.3 50.5 196.1 52.8 189.5 52.8ZM178 31.8H199.8C199.1 26.2 194.9 22.8 189 22.8C183.2 22.8 178.9 26.2 178 31.8Z"
+          d="M169.5 52.8C158.8 52.8 151.5 45.4 151.5 35.6C151.5 25.6 158.7 18.4 169 18.4C179.5 18.4 186 25.4 186 35.2C186 36.2 185.9 37.1 185.8 37.8H158.6C159.3 43.4 163.5 46.9 169.8 46.9C174.1 46.9 177.4 45.3 180.1 42.6L184.2 46.7C180.6 50.6 175.6 52.8 169.5 52.8ZM158.8 32.5H179.2C178.5 27.1 174.5 23.8 169 23.8C163.6 23.8 159.6 27.1 158.8 32.5Z"
           fill={primaryText}
         />
 
-        {/* 'n' */}
+        {/* 'n' (compact kerning) */}
         <path
-          d="M215.5 18.5H222.7V23.2C225.3 19.6 229.6 17.5 234.8 17.5C243.7 17.5 249.5 23.5 249.5 32.5V52H242.2V33.5C242.2 27.3 238.6 23.8 232.8 23.8C226.9 23.8 222.8 27.8 222.8 34V52H215.5V18.5Z"
+          d="M193.5 20H200.4V24.5C202.9 21 207 19 211.8 19C220.2 19 225.8 24.8 225.8 33.5V52H218.8V34.4C218.8 28.4 215.4 25 210 25C204.3 25 200.4 28.9 200.4 34.9V52H193.5V20Z"
           fill={primaryText}
         />
 
         {/* STRATEGIC CONSULTANTS IMPEX */}
         {showSubtitle && (
           <text
-            x="12"
-            y="71"
+            x="8"
+            y="69"
             fill={primaryText}
-            fontSize="12.8"
+            fontSize="10.4"
             fontWeight="800"
             fontFamily="system-ui, -apple-system, sans-serif"
-            letterSpacing="1.6"
+            letterSpacing="1.1"
           >
             STRATEGIC CONSULTANTS IMPEX
           </text>
@@ -88,14 +88,14 @@ export function KaizenLogo({
         {/* Infinite Best Practices. Lasting Impact */}
         {showTagline && (
           <text
-            x="12"
-            y="90"
+            x="8"
+            y="87"
             fill={secondaryText}
-            fontSize="11.5"
+            fontSize="9.8"
             fontStyle="italic"
             fontWeight="500"
             fontFamily="system-ui, -apple-system, sans-serif"
-            letterSpacing="0.4"
+            letterSpacing="0.25"
           >
             Infinite Best Practices. Lasting Impact
           </text>

@@ -96,7 +96,7 @@ export function HeroSection() {
               </a>
 
               <a href="#charter">
-                <Button variant="ghost" size="md" className="text-stone-300 hover:text-white" icon={<ShieldCheck className="w-4 h-4 text-red-400 ml-1" />}>
+                <Button variant="ghost" size="md" className="text-stone-300 hover:text-black" icon={<ShieldCheck className="w-4 h-4 text-red-400 ml-1" />}>
                   Social Impact Charter
                 </Button>
               </a>

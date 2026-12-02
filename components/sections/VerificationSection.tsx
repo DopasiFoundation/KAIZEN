@@ -1,23 +1,11 @@
-"use client";
-
-import React, { useState } from "react";
+import React from "react";
 import { Container } from "../ui/Container";
 import { SectionHeader } from "../ui/SectionHeader";
 import { websiteContent } from "@/data/content";
-import { ExternalLink, CheckSquare, Square, ShieldCheck, FileCheck } from "lucide-react";
+import { ExternalLink, CheckCircle2, FileCheck } from "lucide-react";
 
 export function VerificationSection() {
   const { verification } = websiteContent;
-  const [checkedItems, setCheckedItems] = useState<Record<number, boolean>>({});
-
-  const toggleCheck = (idx: number) => {
-    setCheckedItems((prev) => ({
-      ...prev,
-      [idx]: !prev[idx],
-    }));
-  };
-
-  const completedCount = Object.values(checkedItems).filter(Boolean).length;
 
   return (
     <section id="verification" className="py-16 bg-white border-b border-stone-200">
@@ -30,45 +18,25 @@ export function VerificationSection() {
 
         {/* Balanced Two-Column Grid Filling Full Container Width */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-          {/* Left Column (7 cols): Interactive Checklist */}
+          {/* Left Column (7 cols): Verification Points List */}
           <div className="lg:col-span-7 space-y-4">
-            <div className="flex items-center justify-between">
-              <span className="text-xs font-bold text-stone-500 uppercase tracking-wider font-mono">
-                Verification Protocol (Click to Check Off)
-              </span>
-              <span className="text-xs font-bold text-red-700 font-mono">
-                {completedCount} of {verification.checklist.length} verified
-              </span>
-            </div>
+            <span className="text-xs font-bold text-stone-500 uppercase tracking-wider font-mono block">
+              Verification Protocol
+            </span>
 
-            <div className="space-y-2.5">
-              {verification.checklist.map((item, idx) => {
-                const isChecked = !!checkedItems[idx];
-                return (
-                  <button
-                    key={idx}
-                    type="button"
-                    onClick={() => toggleCheck(idx)}
-                    className={`w-full p-4 rounded-xl border text-left flex items-start gap-3 transition-all duration-150 ${
-                      isChecked
-                        ? "bg-red-50/70 border-red-300 text-red-950"
-                        : "bg-stone-50 border-stone-200 text-stone-800 hover:bg-stone-100/70"
-                    }`}
-                  >
-                    <span className="shrink-0 mt-0.5">
-                      {isChecked ? (
-                        <CheckSquare className="w-5 h-5 text-red-600" />
-                      ) : (
-                        <Square className="w-5 h-5 text-stone-400" />
-                      )}
-                    </span>
-                    <span className={`text-sm sm:text-base leading-relaxed ${isChecked ? "font-semibold" : ""}`}>
-                      {item}
-                    </span>
-                  </button>
-                );
-              })}
-            </div>
+            <ul className="space-y-2.5">
+              {verification.checklist.map((item, idx) => (
+                <li
+                  key={idx}
+                  className="p-4 rounded-xl border bg-stone-50 border-stone-200 text-stone-800 flex items-start gap-3"
+                >
+                  <CheckCircle2 className="w-4 h-4 text-red-700 shrink-0 mt-1" />
+                  <span className="text-sm sm:text-base leading-relaxed">
+                    {item}
+                  </span>
+                </li>
+              ))}
+            </ul>
           </div>
 
           {/* Right Column (5 cols): Sector Reference Points & Document Status */}

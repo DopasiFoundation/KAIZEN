@@ -63,11 +63,12 @@ export function Footer() {
 
         {/* Document Status */}
         <div className="pt-6 space-y-3 text-xs text-stone-400 leading-relaxed">
-          <p>
+          {/* <p>
             <strong className="text-stone-300">Document Status: </strong>
             {websiteContent.verification.documentStatus}
-          </p>
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between text-stone-500 pt-3 border-t border-stone-900 gap-2 font-mono text-[11px]">
+          </p> */}
+          {/* border-t border-stone-900  */}
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between text-stone-500 pt-3 gap-2 font-mono text-[11px]">
             <span>{websiteContent.header.fullEntity}</span>
             <span>Version 1.0 • October 2026</span>
           </div>

@@ -86,15 +86,24 @@ export function HeroGraphic({ className = "" }: { className?: string }) {
           stroke="#EF4444"
           strokeWidth="1"
         />
-        {/* Signature Infinity Mark */}
-        <circle cx="70" cy="55" r="28" fill="#DC2626" fillOpacity="0.18" stroke="#F87171" strokeWidth="1.5" />
+        {/* Signature Kaizen 'ai' Mark */}
+        <circle cx="70" cy="55" r="28" fill="#DC2626" fillOpacity="0.16" stroke="#F87171" strokeWidth="1.5" />
+        {/* Compact Crimson 'a' loop sweeping down-right into bottom curve */}
         <path
-          d="M 56 62 C 51 62, 48 58, 48 54 C 48 50, 51 46, 56 46 C 60 46, 62 49, 65 54 C 68 59, 70 62, 74 62 C 79 62, 82 58, 82 54 C 82 50, 79 46, 74 46"
+          d="M67.2 62.6A7.2 7.2 0 1 1 66.8 54C69.6 57.3 72.1 62.3 75.1 64.1"
           stroke="#EF4444"
-          strokeWidth="3.2"
-          strokeLinecap="round"
+          strokeWidth="3.8"
+          strokeLinecap="butt"
+          strokeLinejoin="round"
         />
-        <circle cx="74" cy="40" r="2.2" fill="#FFFFFF" />
+        {/* Compact Crimson 'i' continuing from bottom break */}
+        <path
+          d="M77.3 64.4A7.2 7.2 0 1 0 79 51.8"
+          stroke="#EF4444"
+          strokeWidth="3.8"
+          strokeLinecap="butt"
+        />
+        <circle cx="78.3" cy="43.8" r="2.6" fill="#FFFFFF" />
         <text x="70" y="105" textAnchor="middle" fill="#FFFFFF" fontSize="14" fontWeight="800" fontFamily="sans-serif" letterSpacing="1">
           KAIZEN
         </text>
