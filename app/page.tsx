@@ -14,8 +14,14 @@ import { SocialImpactCharterSection } from "@/components/sections/SocialImpactCh
 import { GovernanceSafeguardsSection } from "@/components/sections/GovernanceSafeguardsSection";
 import { ScorecardSection } from "@/components/sections/ScorecardSection";
 import { VerificationSection } from "@/components/sections/VerificationSection";
+import { UnderDevelopmentView } from "@/components/sections/UnderDevelopmentView";
+import { SITE_MODE } from "@/config/site";
 
 export default function Home() {
+  if (SITE_MODE === "development") {
+    return <UnderDevelopmentView />;
+  }
+
   return (
     <div className="flex min-h-screen flex-col bg-white">
       {/* Clean, Clutter-Free Header */}
